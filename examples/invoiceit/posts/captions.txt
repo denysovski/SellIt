@@ -1,0 +1,79 @@
+1. meet
+
+Navrhuješ weby. Faktury děláš mezi tím.
+
+InvoiceIt je zdarma a běží v prohlížeči. Vybereš klienta, napíšeš položky a máš hotovo.
+
+Odkaz je v profilu.
+
+Alt text: InvoiceIt dashboard on a dark background with unpaid and received amounts and a monthly chart.
+
+---
+
+2. work-done
+
+Komu z vás teď leží v hlavě faktura, kterou měl poslat v pondělí?
+
+Alt text: White text on orange: The work is done. The invoice is not.
+
+---
+
+3. pocket
+
+Kolik ti klienti dluží? Tady to vidíš dřív, než otevřeš banku.
+
+Alt text: Phone with the InvoiceIt overview: money owed, received and invoiced.
+
+---
+
+4. designs
+
+Dva týdny ladíš identitu a pak pošleš fakturu z Wordu.
+
+Pět návrhů, tvoje logo, tvoje barva.
+
+Alt text: Two invoice designs side by side, one on warm paper and one dark.
+
+---
+
+5. free
+
+Zdarma. Celé.
+
+Žádná placená verze, kterou bys objevil až po dvaceti fakturách.
+
+Alt text: Large orange 0 Kč on a light background.
+
+---
+
+6. overdue
+
+Klient většinou nezapomněl schválně. Jen potřebuje připomenout, a ty to potřebuješ vědět.
+
+Alt text: Close-up of the Needs attention card with an invoice seven days overdue.
+
+---
+
+7. monday
+
+Dvě minuty nad kávou a víš, kdo zaplatil, kdo ne a jak vypadá měsíc.
+
+Alt text: The InvoiceIt dashboard lying back in perspective.
+
+---
+
+8. law
+
+Chybí DIČ? Zápis v rejstříku? InvoiceIt to napíše dřív, než to napíše účetní.
+
+Alt text: Four facts: company numbers checked, register entry, QR payment, data stays in the browser.
+
+---
+
+9. send-it
+
+Ta faktura, co ji odkládáš. Pošli ji dneska.
+
+Odkaz je v profilu.
+
+Alt text: White text on orange: Go on. Send it today.

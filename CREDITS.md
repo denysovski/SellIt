@@ -1,0 +1,15 @@
+# Who this stands on
+
+Ideas were studied and written again in our own words. The original works belong to their authors.
+
+- **Joey Mulcahy**, [Complete Claude Skill Bank](https://joeymulcahyguides.notion.site/the-complete-claude-skill-bank): the nine ways of working in `skills/`.
+- **Anne, AI Creative Direction**, [reel](https://www.instagram.com/reel/DhS2lDQzlQ5/): the five things in `psychology/IMAGES.md`.
+- **Kittl**, [reel](https://www.instagram.com/reel/Dg7i7iGAOVc/): one photo, nine posts.
+- **Harena studio** (SLIK), **digitalsbyjannah**, **Cara Macintosh**: layouts in `styles/PRODUCT-POSTERS.md`.
+- The authors behind the twenty-one Pinterest links are named at each style in `styles/README.md`.
+- **Google**: the official prompt guides linked in `images/NANO-BANANA.md`.
+
+Research: Anderson and Simester 2003 (prices ending in 9) · Pracejus, Olsen and O'Guinn 2006 (white space) · Omnisend 2025 (automated emails).
+
+The pictures in `styles/img` were made with code: three.js, OpenCV and a browser. Light and materials from [@pmndrs/assets](https://github.com/pmndrs/assets) (CC0),
+fonts under the SIL Open Font Licence. NOLL, its bottle and all the events on the posters are invented.

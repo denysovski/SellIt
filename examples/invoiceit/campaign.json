@@ -1,0 +1,29 @@
+{
+  "brand": {
+    "name": "InvoiceIt", "bg": "#0d0d0f", "ink": "#f4f2ee", "accent": "#c94a16", "onAccent": "#ffffff", "font": "'Host Grotesk', sans-serif", "weight": 500,
+    "fontFiles": [{ "family": "Host Grotesk", "weight": 400, "file": "fonts/host-grotesk-latin-400-normal.woff2" }, { "family": "Host Grotesk", "weight": "500 700", "file": "fonts/host-grotesk-latin-500-normal.woff2" },
+      { "family": "Host Grotesk", "weight": 400, "range": "U+0100-024F", "file": "fonts/host-grotesk-latin-ext-400-normal.woff2" }, { "family": "Host Grotesk", "weight": "500 700", "range": "U+0100-024F", "file": "fonts/host-grotesk-latin-ext-500-normal.woff2" }]
+  },
+  "shots": { "desktop": "shots/desktop.jpg", "mobile": "shots/mobile.jpg", "designs": "shots/designs.jpg" },
+  "out": "posts",
+  "posts": [
+    { "name": "meet", "template": "browser", "headline": "Invoicing for the people who make things", "sub": "For web developers and designers. Free, in your browser.", "cta": "Make an invoice",
+      "caption": "Navrhuješ weby. Faktury děláš mezi tím.\n\nInvoiceIt je zdarma a běží v prohlížeči. Vybereš klienta, napíšeš položky a máš hotovo.\n\nOdkaz je v profilu.", "alt": "InvoiceIt dashboard on a dark background with unpaid and received amounts and a monthly chart." },
+    { "name": "work-done", "template": "words", "headline": "The work is done.\nThe invoice is not.",
+      "caption": "Komu z vás teď leží v hlavě faktura, kterou měl poslat v pondělí?", "alt": "White text on orange: The work is done. The invoice is not." },
+    { "name": "pocket", "template": "phone", "headline": "Who owes you, on one screen", "sub": "Unpaid, overdue and paid.",
+      "caption": "Kolik ti klienti dluží? Tady to vidíš dřív, než otevřeš banku.", "alt": "Phone with the InvoiceIt overview: money owed, received and invoiced." },
+    { "name": "designs", "template": "detail", "shot": "designs", "crop": [150, 100, 620], "headline": "It should look like you made it", "sub": "Five invoice designs, all print on A4.",
+      "caption": "Dva týdny ladíš identitu a pak pošleš fakturu z Wordu.\n\nPět návrhů, tvoje logo, tvoje barva.", "alt": "Two invoice designs side by side, one on warm paper and one dark." },
+    { "name": "free", "template": "offer", "headline": "What it costs to send an invoice", "price": "0 Kč", "sub": "Every design, every client, every export. No paid version.",
+      "caption": "Zdarma. Celé.\n\nŽádná placená verze, kterou bys objevil až po dvaceti fakturách.", "alt": "Large orange 0 Kč on a light background." },
+    { "name": "overdue", "template": "detail", "crop": [1022, 605, 400], "headline": "Seven days late. You would have missed it.", "sub": "Overdue invoices come up on their own.",
+      "caption": "Klient většinou nezapomněl schválně. Jen potřebuje připomenout, a ty to potřebuješ vědět.", "alt": "Close-up of the Needs attention card with an invoice seven days overdue." },
+    { "name": "monday", "template": "tilt", "headline": "Monday, 8 a.m. You know where you stand.",
+      "caption": "Dvě minuty nad kávou a víš, kdo zaplatil, kdo ne a jak vypadá měsíc.", "alt": "The InvoiceIt dashboard lying back in perspective." },
+    { "name": "law", "template": "facts", "headline": "It checks what you would forget", "facts": [["IČO and DIČ", "checked before export"], ["§ 435", "register entry"], ["QR Platba", "Czech bank standard"], ["Your data", "stays in your browser"]],
+      "caption": "Chybí DIČ? Zápis v rejstříku? InvoiceIt to napíše dřív, než to napíše účetní.", "alt": "Four facts: company numbers checked, register entry, QR payment, data stays in the browser." },
+    { "name": "send-it", "template": "words", "headline": "Go on.\nSend it today.",
+      "caption": "Ta faktura, co ji odkládáš. Pošli ji dneska.\n\nOdkaz je v profilu.", "alt": "White text on orange: Go on. Send it today." }
+  ]
+}

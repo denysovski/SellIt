@@ -1,0 +1,14 @@
+{
+  "brand": { "name": "Your brand", "bg": "#f3f1ec", "ink": "#141414", "accent": "#b8380f", "onAccent": "#ffffff", "font": "Inter, system-ui, sans-serif", "weight": 600 },
+  "shots": { "desktop": "shots/desktop.png", "mobile": "shots/mobile.png" },
+  "out": "posts",
+  "sizes": ["feed", "square", "story", "link"],
+  "posts": [
+    { "name": "hello", "template": "browser", "headline": "What changes for them", "sub": "The fact that proves it.", "caption": "", "alt": "" },
+    { "name": "quiet", "template": "words", "headline": "One sentence.", "caption": "", "alt": "" },
+    { "name": "phone", "template": "phone", "headline": "The moment it helps", "sub": "Two or three words.", "caption": "", "alt": "" },
+    { "name": "detail", "template": "detail", "crop": [0, 0, 700], "headline": "The part worth seeing", "sub": "Why it matters.", "caption": "", "alt": "" },
+    { "name": "price", "template": "offer", "headline": "What you get", "price": "39 €", "sub": "What is inside, with VAT.", "caption": "", "alt": "" },
+    { "name": "facts", "template": "facts", "headline": "Four true things", "facts": [["312 g", "measured, not guessed"], ["39 €", "with VAT"]], "caption": "", "alt": "" }
+  ]
+}
