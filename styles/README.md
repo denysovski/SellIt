@@ -1,4 +1,4 @@
-# Twenty-one styles
+# Twenty-two styles
 
 What each one looks like, what it does to a person, what it is for and how to make it.
 
@@ -12,6 +12,7 @@ Calm and expensive: [Embossing](#embossing), [Dreamspace](#dreamspace), [Neo-swi
 Fast and sporty: [Trail blur](#trail-blur), [Dithering](#dithering), [Fish-eye](#fish-eye), [Silhouette](#silhouette)  
 Loud and young: [Neo-brutalism](#neo-brutalism), [Acidwave](#acidwave), [Halftone](#halftone), [Y2K Futurism](#y2k-futurism), [Datamosh](#datamosh)  
 Handmade and friendly: [Risograph](#risograph), [K-Design](#k-design), [Typographic lines](#typographic-lines)  
+Glowing: [Ribbed glow](#ribbed-glow)  
 Technical: [Wireframe render](#wireframe-render), [One-bit dither](#one-bit-dither), [Z depth](#z-depth)  
 From another world: [Infrared](#infrared), [Hyperbloom](#hyperbloom), [CRT distortion](#crt-distortion)
 
@@ -352,3 +353,19 @@ More: [luxury](LUXURY.md) · [running brands](RUNNING.md) · [product posters](P
 **Prompt.** Set the type yourself. For the picture: `The product on plain light grey, tilted 25 degrees, even studio light, no shadow on the background`.
 
 **Found on Pinterest:** [this picture](https://www.pinterest.com/pin/1148066130051605176/), [saved by obsidian_fury](https://www.pinterest.com/eshansrathi15/)
+
+## Ribbed glow
+
+<img src="img/ribbed-glow.jpg" width="420" alt="Example of Ribbed glow">
+
+**What it is.** One light, blurred, seen through a sheet of glass with upright ribs. Dark at the edges, a small bright core.
+
+**What it does.** Warmth and curiosity: something is behind the glass. It looks expensive because there is nearly nothing in the picture.
+
+**What for.** Launches, health, sport, drinks, perfume, software, evenings. Not where the product has to be seen in every detail.
+
+**How to make it.** `node tools/make-gradient.mjs --preset moss --title "New: pear" --picture bottle.png`. Five colours of one family from nearly black to bright, the core under a tenth of the picture, words on the dark side. Everything about it: [GRADIENTS.md](../images/GRADIENTS.md).
+
+**Prompt.** `A single glowing light in deep green, lime and a small pale yellow core, seen through a sheet of vertical ribbed glass that fills the frame, the lower left third nearly black and empty.`
+
+**Seen at:** [lusi.uxui](https://www.instagram.com/p/DhaUn3YAzOu/)

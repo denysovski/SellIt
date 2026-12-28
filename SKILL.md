@@ -30,7 +30,8 @@ Turns a product, a website or a single photo into a campaign people stop at: who
 - One product photo → nine posts: `images/ONE-PHOTO-NINE-POSTS.md`
 - A website or screenshot → posts: `images/WEBSITE-MOCKUPS.md` and `tools/make-posts.mjs`
 - Studio shot from a phone photo, product in a scene, one model through a campaign, movement, recasting, video plans: `skills/README.md`
-- Style: `styles/README.md` (21), `styles/LUXURY.md`, `styles/RUNNING.md`, `styles/PRODUCT-POSTERS.md`
+- A glowing gradient as a background or a whole post: `images/GRADIENTS.md`, `tools/make-gradient.mjs`, sliders in `tools/gradient/studio.html`
+- Style: `styles/README.md` (22), `styles/LUXURY.md`, `styles/RUNNING.md`, `styles/PRODUCT-POSTERS.md`
 - A finished campaign: `examples/invoiceit/`
 
 ## What usually comes in
@@ -40,6 +41,9 @@ the tool, fix every `FIX`, look at each file, send the pictures, `grid.png` and 
 
 **"Here is my product, make a campaign."** Intake, nine steps. Make what is only type yourself. For the pictures give one finished prompt after another: what to
 upload, in which order, what to look for in the result. When they send the picture back, check it and write the correction.
+
+**"Make me a gradient"**, or a post without any picture. Take the brand's colour, build the five colours, make six shapes (`--variants 6`), show them, then every size
+of the chosen one with the words. Fix every `FIX`.
 
 **"Write me a prompt."** One prompt in the order of `images/NANO-BANANA.md`, with the ratio, the light, the empty space and one small accident. No "ultra-realistic, 8K".
 

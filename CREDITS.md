@@ -7,6 +7,7 @@ Ideas were studied and written again in our own words. The original works belong
 - **Kittl**, [reel](https://www.instagram.com/reel/Dg7i7iGAOVc/): one photo, nine posts.
 - **Harena studio** (SLIK), **digitalsbyjannah**, **Cara Macintosh**: layouts in `styles/PRODUCT-POSTERS.md`.
 - The authors behind the twenty-one Pinterest links are named at each style in `styles/README.md`.
+- **lusi.uxui**, [post](https://www.instagram.com/p/DhaUn3YAzOu/): the ribbed gradient in `images/GRADIENTS.md`; our tool is new code.
 - **Google**: the official prompt guides linked in `images/NANO-BANANA.md`.
 
 Research: Anderson and Simester 2003 (prices ending in 9) · Pracejus, Olsen and O'Guinn 2006 (white space) · Omnisend 2025 (automated emails).
