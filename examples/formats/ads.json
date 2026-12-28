@@ -1,0 +1,18 @@
+{
+  "brand": { "name": "NOLL", "url": "Sample brand", "bg": "#eceee2", "ink": "#16241a", "accent": "#5f8f2f", "onAccent": "#ffffff", "product": "noll.svg" },
+  "sizes": ["feed"],
+  "ads": [
+    { "format": "notfor", "title": "This drink is not for everyone", "items": ["For the one who drives", "For the one with work at six", "For the third glass", "For just because"] },
+    { "format": "signs", "title": "Four signs you will like it", "items": ["You ask what is in it", "You leave the party last, sober", "You like it bitter", "You are tired of cola"] },
+    { "format": "stat", "title": "A taxi home costs €24. This costs €3.", "text": "Drive yourself. It tastes like the evening, without the morning.", "button": "Find a shop", "source": "Sample numbers for this example" },
+    { "format": "numbers", "title": "What people said", "items": [["8 of 10", "would order it again"], ["0.0 %", "alcohol, measured"]], "source": "Sample numbers for this example" },
+    { "format": "venn", "title": "For both of you", "items": ["wants a real drink", "has to drive"] },
+    { "format": "receipts", "title": "Same table, other bill", "items": [["Wine", "€38", "one bottle", "one taxi"], ["NOLL", "€9", "three bottles", "own car"]], "source": "Sample numbers for this example" },
+    { "format": "tiers", "title": "Our honest ranking", "items": [["S", "pear"], ["A", "plum, mint"], ["B", "ginger"], ["C", "beetroot"]] },
+    { "format": "ticket", "title": "One free at the bar", "text": "Friday, until they are gone", "items": ["pear", "plum", "mint", "ginger", "pear"], "code": "take one" },
+    { "format": "soon", "title": "Not yet", "date": "15 January", "text": "Something bitter is coming" },
+    { "format": "search", "title": "drink that is not juice", "items": ["Bitter, not sweet", "Nothing in it you can't read", "In a glass bottle"] },
+    { "format": "board", "title": "What do you order when you drive?", "items": ["water", "cola", "nothing"], "votes": [4, 9, 6], "source": "Asked at one table. A sample, not a study" },
+    { "format": "playlist", "title": "Songs for the way home", "text": "Seven stops, nobody sings", "items": ["Last round, no thanks", "Keys on the table", "Window half open", "Green light, green light", "Seven stops", "Somebody hums", "Home before one"] }
+  ]
+}

@@ -1,5 +1,7 @@
 # Kinds of still ads that keep working
 
+More, with what each does to a person: [thirty-five formats](THIRTY-FIVE.md). Twelve of them are built by `tools/make-ads.mjs`.
+
 Pick by what the person needs to believe. Every description says what is in the picture and what the words do.
 
 **Show the thing**

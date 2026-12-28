@@ -2,7 +2,7 @@
 
 Ideas were studied and written again in our own words. The original works belong to their authors.
 
-- **Joey Mulcahy**, [Complete Claude Skill Bank](https://joeymulcahyguides.notion.site/the-complete-claude-skill-bank): the nine ways of working in `skills/`.
+- **Joey Mulcahy**, [Complete Claude Skill Bank](https://joeymulcahyguides.notion.site/the-complete-claude-skill-bank): the nine ways of working in `skills/`, one brand folder for everything (`tools/brand.mjs`), looking before writing in `skills/packshot.md`, and his collection of thirty-five ads behind `ads/THIRTY-FIVE.md`. All nine of his pages and his open packshot skill were read in December 2026; words, prompts and code here are ours.
 - **Anne, AI Creative Direction**, [reel](https://www.instagram.com/reel/DhS2lDQzlQ5/): the five things in `psychology/IMAGES.md`.
 - **Kittl**, [reel](https://www.instagram.com/reel/Dg7i7iGAOVc/): one photo, nine posts.
 - **Harena studio** (SLIK), **digitalsbyjannah**, **Cara Macintosh**: layouts in `styles/PRODUCT-POSTERS.md`.

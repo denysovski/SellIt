@@ -29,7 +29,10 @@ Turns a product, a website or a single photo into a campaign people stop at: who
 - Prompts: `images/NANO-BANANA.md` for how, `images/PROMPTS.md` for ready ones
 - One product photo → nine posts: `images/ONE-PHOTO-NINE-POSTS.md`
 - A website or screenshot → posts: `images/WEBSITE-MOCKUPS.md` and `tools/make-posts.mjs`
-- Studio shot from a phone photo, product in a scene, one model through a campaign, movement, recasting, video plans: `skills/README.md`
+- **Before the first picture for a brand:** `node tools/brand.mjs new <brand>`, then read `brands/<brand>/LOOK.md` every time
+- Phone photos → studio: `skills/packshot.md` · product in a scene: `skills/product-scene.md` · one invented person: `skills/model.md`, `skills/campaign-photo.md`
+- Many still ads: `skills/static-ads.md`, `ads/THIRTY-FIVE.md`, `tools/make-ads.mjs` · an ad that works and is tired: `skills/recast.md`
+- A still that moves: `skills/add-motion.md`, `tools/make-motion.mjs` · a plan for a filmed video: `skills/product-video.md` · a film about a world: `skills/brand-film.md`
 - A glowing gradient as a background or a whole post: `images/GRADIENTS.md`, `tools/make-gradient.mjs`, sliders in `tools/gradient/studio.html`
 - Style: `styles/README.md` (22), `styles/LUXURY.md`, `styles/RUNNING.md`, `styles/PRODUCT-POSTERS.md`
 - A finished campaign: `examples/invoiceit/`
@@ -44,6 +47,8 @@ upload, in which order, what to look for in the result. When they send the pictu
 
 **"Make me a gradient"**, or a post without any picture. Take the brand's colour, build the five colours, make six shapes (`--variants 6`), show them, then every size
 of the chosen one with the words. Fix every `FIX`.
+
+**"Give me many ads."** Worries first, a format for each, words before pictures, `ads.json`, then the sheet. Read `skills/static-ads.md`.
 
 **"Write me a prompt."** One prompt in the order of `images/NANO-BANANA.md`, with the ratio, the light, the empty space and one small accident. No "ultra-realistic, 8K".
 
