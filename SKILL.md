@@ -1,6 +1,6 @@
 ---
 name: sellit
-description: Builds whole ad campaigns - buyer psychology, campaign names, hooks, captions, post plans, prompts for Nano Banana (Gemini images) and finished posts from a website screenshot or one product photo. Use for ads, Instagram posts, stories, carousels, launches, product posters, mockup posts, ad copy, image prompts, visual styles (risograph, dithering, halftone, luxury...) or checking whether a picture looks like AI. Free tools only by default. Not for building websites - that is ProUI.
+description: Builds whole ad campaigns - buyer psychology, campaign names, hooks, captions, post plans, prompts for Nano Banana (Gemini images) and finished posts from a website screenshot or one product photo. Use for ads, Instagram posts, stories, carousels, launches, product posters, mockup posts, ad copy, image prompts, glowing gradients, visual styles (risograph, dithering, halftone, luxury...) or checking whether a picture looks like AI. Free tools only by default. Not for building websites - that is ProUI.
 ---
 
 # SellIt
