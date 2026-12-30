@@ -1,0 +1,22 @@
+{
+  "logo": "logo.svg",
+  "colour": "#2f5bff",
+  "size": "story",
+  "logoWidth": 0.3,
+  "title": "BrandIt",
+  "endGround": "#2f5bff",
+  "pictures": [
+    {"file": "pictures/mug.jpg", "x": 0.52, "y": 0.64, "w": 0.3},
+    {"file": "pictures/billboard.jpg", "x": 0.5, "y": 0.35, "w": 0.3},
+    {"file": "pictures/paddle.jpg", "x": 0.5, "y": 0.36, "w": 0.4},
+    {"file": "pictures/tote.jpg", "x": 0.5, "y": 0.62, "w": 0.36},
+    {"file": "pictures/phone.jpg", "x": 0.5, "y": 0.5, "w": 0.34},
+    {"file": "pictures/tv.jpg", "x": 0.41, "y": 0.55, "w": 0.36},
+    {"file": "pictures/poster.jpg", "x": 0.5, "y": 0.48, "w": 0.4},
+    {"file": "pictures/bottle.jpg", "x": 0.5, "y": 0.67, "w": 0.3},
+    {"file": "pictures/sign.jpg", "x": 0.5, "y": 0.4, "w": 0.45},
+    {"file": "pictures/window.jpg", "x": 0.5, "y": 0.48, "w": 0.36},
+    {"file": "pictures/box.jpg", "x": 0.5, "y": 0.6, "w": 0.42, "turn": -4},
+    {"file": "pictures/button.jpg", "x": 0.5, "y": 0.5, "w": 0.36}
+  ]
+}

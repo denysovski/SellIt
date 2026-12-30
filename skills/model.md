@@ -1,4 +1,4 @@
-[Nine ways](README.md) · [Campaign photo](campaign-photo.md) · [What must be labelled](../ads/LEGAL.md)
+[All ways](README.md) · [Campaign photo](campaign-photo.md) · [What must be labelled](../ads/LEGAL.md)
 
 # Model
 

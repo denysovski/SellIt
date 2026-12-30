@@ -1,4 +1,4 @@
-[Nine ways](README.md) · [35 formats](../ads/THIRTY-FIVE.md) · [Kinds of ads](../ads/FORMATS.md) · [Testing](../ads/TESTING.md)
+[All ways](README.md) · [35 formats](../ads/THIRTY-FIVE.md) · [Kinds of ads](../ads/FORMATS.md) · [Testing](../ads/TESTING.md)
 
 # Static ads
 

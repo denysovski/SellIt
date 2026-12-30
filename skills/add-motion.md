@@ -1,4 +1,4 @@
-[Nine ways](README.md) · [Product video](product-video.md) · [Sizes](../ads/PLATFORMS.md)
+[All ways](README.md) · [Product video](product-video.md) · [Sizes](../ads/PLATFORMS.md)
 
 # Add motion
 

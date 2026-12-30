@@ -1,6 +1,6 @@
 ---
 name: sellit
-description: Builds whole ad campaigns - buyer psychology, campaign names, hooks, captions, post plans, prompts for Nano Banana (Gemini images) and finished posts from a website screenshot or one product photo. Use for ads, Instagram posts, stories, carousels, launches, product posters, mockup posts, ad copy, image prompts, glowing gradients, visual styles (risograph, dithering, halftone, luxury...) or checking whether a picture looks like AI. Free tools only by default. Not for building websites - that is ProUI.
+description: Builds whole ad campaigns - buyer psychology, campaign names, hooks, captions, post plans, prompts for Nano Banana (Gemini images) and finished posts from a website screenshot or one product photo. Use for ads, Instagram posts, stories, carousels, launches, product posters, mockup posts, ad copy, image prompts, glowing gradients, logo films, brand systems, visual styles (risograph, dithering, halftone, luxury...) or checking whether a picture looks like AI. Free tools only by default. Not for building websites - that is ProUI.
 ---
 
 # SellIt
@@ -33,6 +33,8 @@ Turns a product, a website or a single photo into a campaign people stop at: who
 - Phone photos → studio: `skills/packshot.md` · product in a scene: `skills/product-scene.md` · one invented person: `skills/model.md`, `skills/campaign-photo.md`
 - Many still ads: `skills/static-ads.md`, `ads/THIRTY-FIVE.md`, `tools/make-ads.mjs` · an ad that works and is tired: `skills/recast.md`
 - A still that moves: `skills/add-motion.md`, `tools/make-motion.mjs` · a plan for a filmed video: `skills/product-video.md` · a film about a world: `skills/brand-film.md`
+- A logo film, fifty-two pictures around a logo that stands still: `skills/logo-cut.md`, `tools/logo-cut.mjs`
+- Everything looks the same, or nothing looks like the brand: `skills/alive-brand.md` (melody and riff)
 - A glowing gradient as a background or a whole post: `images/GRADIENTS.md`, `tools/make-gradient.mjs`, sliders in `tools/gradient/studio.html`
 - Style: `styles/README.md` (22), `styles/LUXURY.md`, `styles/RUNNING.md`, `styles/PRODUCT-POSTERS.md`
 - A finished campaign: `examples/invoiceit/`
@@ -47,6 +49,8 @@ upload, in which order, what to look for in the result. When they send the pictu
 
 **"Make me a gradient"**, or a post without any picture. Take the brand's colour, build the five colours, make six shapes (`--variants 6`), show them, then every size
 of the chosen one with the words. Fix every `FIX`.
+
+**"Make a film with my logo."** Read `skills/logo-cut.md`. Their own logo only, photos from the front, the sheet before the film, and say that it flashes.
 
 **"Give me many ads."** Worries first, a format for each, words before pictures, `ads.json`, then the sheet. Read `skills/static-ads.md`.
 

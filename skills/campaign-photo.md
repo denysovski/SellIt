@@ -1,4 +1,4 @@
-[Nine ways](README.md) · [Model](model.md) · [Recast](recast.md)
+[All ways](README.md) · [Model](model.md) · [Recast](recast.md)
 
 # Campaign photo
 

@@ -1,4 +1,4 @@
-[Nine ways](README.md) · [Hooks](../ads/HOOKS.md) · [Honesty](../psychology/HONESTY.md)
+[All ways](README.md) · [Hooks](../ads/HOOKS.md) · [Honesty](../psychology/HONESTY.md)
 
 # Product video
 

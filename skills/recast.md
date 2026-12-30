@@ -1,4 +1,4 @@
-[Nine ways](README.md) · [Testing](../ads/TESTING.md) · [Model](model.md)
+[All ways](README.md) · [Testing](../ads/TESTING.md) · [Model](model.md)
 
 # Recast
 

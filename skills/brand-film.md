@@ -1,4 +1,4 @@
-[Nine ways](README.md) · [Luxury](../styles/LUXURY.md) · [Add motion](add-motion.md)
+[All ways](README.md) · [Luxury](../styles/LUXURY.md) · [Add motion](add-motion.md)
 
 # Brand film
 

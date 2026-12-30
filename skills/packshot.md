@@ -1,4 +1,4 @@
-[Nine ways](README.md) · [The check](../images/CHECK.md) · [Prompts](../images/PROMPTS.md)
+[All ways](README.md) · [The check](../images/CHECK.md) · [Prompts](../images/PROMPTS.md)
 
 # Packshot
 

@@ -8,6 +8,16 @@ Written once, read before every picture. Short sentences. What isn't known stays
 - **How it talks**: [three words, and one sentence it would say]
 - **What it never says**: [words, claims, jokes]
 
+## Melody
+Four things that are the same everywhere. Everything else may play (`skills/alive-brand.md`).
+- **Typeface**: [one, two weights at most]
+- **Colour**: [one, HEX]
+- **Room**: [how much stays empty, in percent]
+- **Feeling**: [one sentence]
+
+## Riffs so far
+Place, object or joke, and when, so that nothing is repeated. Empty at the beginning.
+
 ## The picture
 - **Light**: [direction, hard or soft, time of day]
 - **Colours**: [two or three HEX, and what each is for]

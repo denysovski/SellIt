@@ -8,6 +8,8 @@ Ideas were studied and written again in our own words. The original works belong
 - **Harena studio** (SLIK), **digitalsbyjannah**, **Cara Macintosh**: layouts in `styles/PRODUCT-POSTERS.md`.
 - The authors behind the twenty-one Pinterest links are named at each style in `styles/README.md`.
 - **lusi.uxui**, [post](https://www.instagram.com/p/DhaUn3YAzOu/): the ribbed gradient in `images/GRADIENTS.md`; our tool is new code.
+- **axln.studio**, [film](https://www.instagram.com/p/DhVh15fI3BB/) and [tutorial](https://www.instagram.com/p/DhfglAmv1MP/): the logo that stands still, in `skills/logo-cut.md`; the tool is new code.
+- **iambrandenchong**, [reel](https://www.instagram.com/p/DhjvvQKh9Tm/), about Ramp and its creative director **Paul Jun**: melody and riff in `skills/alive-brand.md`.
 - **Google**: the official prompt guides linked in `images/NANO-BANANA.md`.
 
 Research: Anderson and Simester 2003 (prices ending in 9) · Pracejus, Olsen and O'Guinn 2006 (white space) · Omnisend 2025 (automated emails).

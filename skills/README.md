@@ -1,6 +1,6 @@
-# Nine ways of working
+# Eleven ways of working
 
-One page for each. They follow the ideas of **Joey Mulcahy**, who runs brand creative at 2AM and shared how he does it in his [Complete Claude Skill Bank](https://joeymulcahyguides.notion.site/the-complete-claude-skill-bank). He connects Claude to paid image and video services. Here the same jobs are done **for free**: Claude looks, writes and checks, the Gemini app makes the pictures, and the tools in this repository set the type and add the movement. Everything is written again in our own words.
+One page for each. Nine of them follow the ideas of **Joey Mulcahy**, who runs brand creative at 2AM and shared how he does it in his [Complete Claude Skill Bank](https://joeymulcahyguides.notion.site/the-complete-claude-skill-bank). He connects Claude to paid image and video services. Here the same jobs are done **for free**: Claude looks, writes and checks, the Gemini app makes the pictures, and the tools in this repository set the type and add the movement. Everything is written again in our own words.
 
 **Pictures**
 - [Packshot](packshot.md): photos from a phone become a clean studio picture
@@ -15,13 +15,17 @@ One page for each. They follow the ideas of **Joey Mulcahy**, who runs brand cre
 - [Add motion](add-motion.md): a still becomes a film of 3 to 12 seconds
 - [Product video](product-video.md): unboxing, trying on, a day with it, made to look like a person filmed it
 - [Brand film](brand-film.md): not the product, but the world it lives in
+- [Logo cut](logo-cut.md): the logo stands still, fifty-two pictures change around it
+
+**The brand itself**
+- [A brand that feels alive](alive-brand.md): four things that never change, everything else may play
 
 **After it works**
 - [Recast](recast.md): the same winning idea with another person, product or place
 
 ## What he does and most people don't
 
-Reading all nine together, these are the habits behind them. They matter more than any single prompt.
+Reading his nine together, these are the habits behind them. They matter more than any single prompt.
 
 1. **The brand is described once.** One folder with the look, the product photos and the models. Every way of working reads it, so nobody explains the brand again and everything matches. `node tools/brand.mjs new <brand>`
 2. **Look first, then write.** Before a prompt there is a careful description of the product: its form, its material, every word on the label. The prompt is made from that, not from a wish.

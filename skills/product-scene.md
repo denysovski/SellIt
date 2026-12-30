@@ -1,4 +1,4 @@
-[Nine ways](README.md) · [Packshot](packshot.md) · [Prompts](../images/PROMPTS.md)
+[All ways](README.md) · [Packshot](packshot.md) · [Prompts](../images/PROMPTS.md)
 
 # Product in a scene
 

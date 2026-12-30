@@ -69,6 +69,18 @@ node tools/make-motion.mjs bottle.jpg --move push --seconds 6
 
 <br>
 
+### A film around your logo
+
+The logo never moves. Fifty-two pictures change around it, in your colour, on the beat, with lines measured on the mark itself. [How it works](skills/logo-cut.md).
+
+<img src="examples/logo-cut/sheet.jpg" width="100%" alt="All fifty-two frames of a logo film for BrandIt in blue, black and white">
+
+```bash
+node tools/logo-cut.mjs film.json --out film.mp4
+```
+
+<br>
+
 ## Try it
 
 **In Claude.** Add this repository as a skill and write what you want:
@@ -76,6 +88,7 @@ node tools/make-motion.mjs bottle.jpg --move push --seconds 6
 ```text
 Make a campaign for this bottle.                                  (with a photo)
 Make posts from my website so that I can show it to people.       (with the address)
+Make a film with my logo.                                         (with the SVG and photos)
 Our best ad is getting tired. Give me three versions.
 Turn these phone photos into pictures for the shop.
 Does this picture look like AI?
@@ -115,7 +128,7 @@ Buyers, [prices](psychology/PRICING.md), why a [picture](psychology/IMAGES.md) l
 **[How an ad is built](ads/ANATOMY.md)**
 [Hooks](ads/HOOKS.md) in English and Czech, [kinds of ads](ads/FORMATS.md), [thirty-five formats](ads/THIRTY-FIVE.md), [sizes](ads/PLATFORMS.md), [testing](ads/TESTING.md), [law](ads/LEGAL.md).
 
-**[Nine ways of working](skills/README.md)**
+**[Eleven ways of working](skills/README.md)**
 [Packshot](skills/packshot.md) · [product in a scene](skills/product-scene.md) · [static ads](skills/static-ads.md) · [model](skills/model.md) · [campaign photo](skills/campaign-photo.md) · [add motion](skills/add-motion.md) · [product video](skills/product-video.md) · [recast](skills/recast.md) · [brand film](skills/brand-film.md)
 
 **[Pictures](images/NANO-BANANA.md)**
