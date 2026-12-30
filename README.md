@@ -129,7 +129,7 @@ Buyers, [prices](psychology/PRICING.md), why a [picture](psychology/IMAGES.md) l
 [Hooks](ads/HOOKS.md) in English and Czech, [kinds of ads](ads/FORMATS.md), [thirty-five formats](ads/THIRTY-FIVE.md), [sizes](ads/PLATFORMS.md), [testing](ads/TESTING.md), [law](ads/LEGAL.md).
 
 **[Eleven ways of working](skills/README.md)**
-[Packshot](skills/packshot.md) · [product in a scene](skills/product-scene.md) · [static ads](skills/static-ads.md) · [model](skills/model.md) · [campaign photo](skills/campaign-photo.md) · [add motion](skills/add-motion.md) · [product video](skills/product-video.md) · [recast](skills/recast.md) · [brand film](skills/brand-film.md)
+[Packshot](skills/packshot.md) · [product in a scene](skills/product-scene.md) · [static ads](skills/static-ads.md) · [model](skills/model.md) · [campaign photo](skills/campaign-photo.md) · [add motion](skills/add-motion.md) · [product video](skills/product-video.md) · [recast](skills/recast.md) · [brand film](skills/brand-film.md) · [logo cut](skills/logo-cut.md) · [a brand that feels alive](skills/alive-brand.md)
 
 **[Pictures](images/NANO-BANANA.md)**
 How to write a prompt, [ready ones](images/PROMPTS.md), [one photo into nine posts](images/ONE-PHOTO-NINE-POSTS.md), [the check](images/CHECK.md) that finds a sixth finger before your customers do.
